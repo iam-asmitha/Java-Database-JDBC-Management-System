@@ -1,0 +1,19 @@
+
+# Java compiled files
+*.class
+out/
+bin/
+
+# VS Code settings
+.vscode/
+
+# MySQL Connector JAR
+lib/*.jar
+
+# Sensitive database configuration
+.env
+config.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
